@@ -33,7 +33,7 @@ export default function Charities() {
               <Card key={charity.id} className="overflow-hidden border-pink-500/30 bg-gradient-to-br from-card to-pink-900/10">
                 {charity.imageUrl && (
                   <div className="h-64 w-full">
-                    <img src={charity.imageUrl} alt={charity.name} className="w-full h-full object-cover" />
+                    <img src={charity.imageUrl} alt={charity.name} referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                   </div>
                 )}
                 <CardContent className="p-8">
@@ -76,7 +76,7 @@ export default function Charities() {
             <Card key={charity.id} className="hover:border-primary/30 transition-colors">
                {charity.imageUrl && (
                 <div className="h-40 w-full overflow-hidden">
-                  <img src={charity.imageUrl} alt={charity.name} className="w-full h-full object-cover hover:scale-105 transition-transform" />
+                  <img src={charity.imageUrl} alt={charity.name} referrerPolicy="no-referrer" className="w-full h-full object-cover hover:scale-105 transition-transform" />
                 </div>
               )}
               <CardHeader>
